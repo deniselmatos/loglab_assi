@@ -1,0 +1,10 @@
+ecommerce_ds_24f7dacd46fd.jsonl
+*.jsonl
+*.jsonl.gz
+relatorio_incidentes.csv
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.streamlit/secrets.toml
+*.tmp
